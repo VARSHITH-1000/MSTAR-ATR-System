@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+datasets/
+MSTAR/
+data/
+
+# Model files
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
